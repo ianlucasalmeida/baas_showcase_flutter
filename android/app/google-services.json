@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "3282423683",
+    "project_id": "baas-showcase",
+    "storage_bucket": "baas-showcase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:3282423683:android:3603932dfb03bc4212b0b6",
+        "android_client_info": {
+          "package_name": "com.example.baas_showcase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "3282423683-6evha3505acg3fu1pb82ch91o06098hb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD49GlpN_SrQ8KapG4--1piwN5-Gkg39Zg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "3282423683-6evha3505acg3fu1pb82ch91o06098hb.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

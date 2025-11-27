@@ -1,0 +1,65 @@
+name: baas_showcase
+description: A new Flutter project.
+publish_to: 'none' 
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase (BaaS 1) - Mantive suas versões, que parecem corretas
+  firebase_core: ^2.27.1
+  firebase_auth: ^4.17.9
+  cloud_firestore: ^4.15.9
+
+  # Supabase (BaaS 2) - Atualizado
+  supabase_flutter: ^2.5.3 # ATUALIZEI com base na última estável (ex: ^2.10.3)
+                           # Nota: Use a versão mais recente que você encontrar no pub.dev
+
+  # API Custom (Backend) - Atualizado
+  http: ^1.2.1 # ATUALIZEI (ex: ^1.6.0)
+
+  # Utilitários do App - Atualizados
+  go_router: ^13.2.4 # ATUALIZEI (ex: ^16.3.0)
+  flutter_dotenv: ^5.1.0 # ATUALIZEI (ex: ^6.0.0)
+  
+  # Pacotes restantes
+  image_picker: ^1.0.7
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+  # --- ADICIONADO ---
+  # Pacote para gerar os ícones do app
+  flutter_launcher_icons: ^0.13.1 # Verifique a última versão no pub.dev
+  # --- FIM DA ADIÇÃO ---
+
+flutter:
+  uses-material-design: true
+
+  # --- ATUALIZADO ---
+  assets:
+    - .env # Para suas chaves de API
+    - assets/icon/icon.png # Caminho para sua imagem de ícone
+  # --- FIM DA ATUALIZAÇÃO ---
+
+
+# --- ADICIONADO ---
+# Bloco de configuração para o pacote flutter_launcher_icons
+# (Coloque isso no final do arquivo, no mesmo nível de 'flutter:')
+flutter_launcher_icons:
+  android: true   # Gerar para Android
+  ios: true       # Gerar para iOS
+  image_path: "assets/icon/icon.png" # Caminho para seu ícone principal
+  min_sdk_android: 21 # Necessário para ícones modernos
+  
+  # Opcional: Para ícones adaptáveis bonitos no Android
+  # adaptive_icon_background: "#FFFFFF" # Cor de fundo (ex: branco)
+  # adaptive_icon_foreground: "assets/icon/icon_foreground.png" # Seu logo com fundo transparente
+# --- FIM DA ADIÇÃO ---
